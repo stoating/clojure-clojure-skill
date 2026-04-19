@@ -1,0 +1,6 @@
+{
+  "name": "clojure",
+  "description": "Clojure style guide skill — formatting, naming, idiomatic patterns, namespace organization, functions, macros, documentation, and testing conventions.",
+  "version": "0.1.0",
+  "skills": "./"
+}
