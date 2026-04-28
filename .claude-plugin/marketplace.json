@@ -9,9 +9,8 @@
   "plugins": [
     {
       "name": "clojure",
-      "source": "./",
-      "description": "Clojure style guide skill — formatting, naming, idiomatic patterns, namespace organization, functions, macros, documentation, and testing conventions.",
-      "version": "0.1.0"
+      "source": "./plugins/clojure",
+      "description": "Clojure style guide skill — formatting, naming, idiomatic patterns, namespace organization, functions, macros, documentation, and testing conventions."
     }
   ]
 }
